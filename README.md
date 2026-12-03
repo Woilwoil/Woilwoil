@@ -25,7 +25,6 @@ exploration, contrôle qualité, nettoyage, stockage et orchestration.
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-> Retirez les badges des technologies que vous ne maîtrisez pas encore.
 
 ---
 
