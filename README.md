@@ -2,7 +2,7 @@
 
 # 👾 Hello, world
 
-### Data · Hardware · Rétro-informatique · Bidouille
+### Data · Hardware · Informatique
 
 *Je construis des flux de données fiables, avec la curiosité de celui qui veut comprendre comment les choses fonctionnent.*
 
