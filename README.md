@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👾 Hello, world
+# 👾 Hello, world !
 
 ### Data · Hardware · Informatique
 
